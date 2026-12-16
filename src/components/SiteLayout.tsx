@@ -7,7 +7,7 @@ import "@/app/globals.css";
 
 export const viewport: Viewport = { themeColor: "#090c14" };
 export const siteMetadata = (locale: Locale): Metadata => ({
-  metadataBase: new URL("https://huangyingting.github.io"),
+  metadataBase: new URL("https://gamedev.genisisiq.com"),
   title: { default: messages[locale].siteTitle, template: `%s | ${messages[locale].siteName}` },
   description: messages[locale].siteDescription,
 });
